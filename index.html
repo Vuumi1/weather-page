@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Mentor | Weather app</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/normalize.css">
+  <link rel="stylesheet" href="style/weather.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">
+        <img src="assets/images/logo.svg" alt="">
+      </div>
+
+      <div class="units">
+        <img src="assets/images/icon-units.svg" alt="">
+        <p>Units</p>
+
+
+        <div class="units-content">
+          <div class="temprature-units">
+            <p class="opt-header">Temprature</p>
+            <div data-option-temp = "celsius" class="option checked">
+              <p>Celcsius (&deg;C)</p>
+              <p class="check">&#10004;</p>
+            </div>
+
+            <div data-option-temp = "fahrenheit" class="option">
+              <p>Farenheit (&deg;F)</p>
+              <p class="check">&#10004;</p>
+            </div>
+          </div>
+          <hr>
+
+
+          <div class="windspeed-units">
+            <p class="opt-header">Wind Speed</p>
+            <div data-option-wind = "kmh" class="option checked">
+              <p>km/hr</p>
+              <p class="check">&#10004;</p>
+            </div>
+
+            <div data-option-wind = "mph" class="option">
+              <p>mph</p>
+              <p class="check">&#10004;</p>
+            </div>
+          </div>
+
+          <hr>
+
+
+          <div class="preceptation-units">
+            <p class="opt-header">Preceptation</p>
+            <div data-option-preceptation = "mm" class="option checked">
+              <p>Millimeters</p>
+              <p class="check">&#10004;</p>
+            </div>
+
+            <div data-option-preceptation = "inch" class="option">
+              <p>Inches (in)</p>
+              <p class="check">&#10004;</p>
+            </div>
+          </div>
+
+
+          <div class="save">Save Changes</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <h1 class="caption">How's the sky looking today?</h1>
+
+
+
+  <div class="container">
+    <div class="search-box">
+      <div class="search-input-container">
+        <input type="text" placeholder="Search for a place...">
+        <img src="assets/images/icon-search.svg" alt="">
+      </div>
+      <div class="search-btn">Search</div>
+    </div>
+  </div>
+
+
+
+
+
+<div class="parent container">
+  <div class="grid">
+    <div class="current-day">
+      <div class="current-day-time">
+        <p class="location">Placeholder, Placeholder</p>
+        <p class="time">placeholder, placeholder 0, 0000</p>
+      </div>
+
+      <div class="temp">
+        <img src="assets/images/icon-clear.webp" alt="">
+        <p>0&deg;</p>
+      </div>
+    </div>
+
+    <div class="weather">
+      <div class="feels-like weather-stat">
+        <p class="stat-header">Feels Like</p>
+        <p class="stat-number">0&deg;</p>
+      </div>
+
+      <div class="humidity weather-stat">
+        <p class="stat-header">Humidity</p>
+        <p class="stat-number">0%</p>
+      </div>
+
+      <div class="wind weather-stat">
+        <p class="stat-header">Wind</p>
+        <p class="stat-number wind">14 <span> km/h</span></p>
+      </div>
+
+      <div class="perceptation weather-stat">
+        <p class="stat-header">perceptation</p>
+        <p class="stat-number preceptation">0 <span> mm</span></p>
+      </div>
+    </div>
+
+
+
+
+
+      <div class="days">
+        <div class="day">
+          <p class="day-header">Day1</p>
+          <img class="day-icon" src="assets/images/icon-rain.webp" alt="">
+
+          <div class="day-info">
+            <div class="feels-like stat">
+              <p>Feels Like: <span></span></p>
+            </div>
+
+
+
+            <div class="wind stat">
+              <p>Wind: <span class="stat-number wind"></span></p>
+            </div>
+
+            <div class="perceptation stat">
+              <p>Perceptation: <span class="stat-number preceptation"></span></p>
+            </div>
+          </div>
+
+          <div>
+            <span class="max-temp">1&deg;</span>
+            <span class="min-temp">0&deg;</span>
+          </div>
+        </div>
+
+        <div class="day">
+          <p class="day-header">Day2</p>
+          <img class="day-icon" src="assets/images/icon-rain.webp" alt="">
+
+          <div class="day-info">
+            <div class="feels-like stat">
+              <p>Feels Like: <span></span></p>
+            </div>
+
+
+            <div class="wind stat">
+              <p>Wind: <span class="stat-number wind"></span></p>
+            </div>
+
+            <div class="perceptation stat">
+              <p>Perceptation: <span></span></p>
+            </div>
+          </div>
+
+          <div>
+            <span class="max-temp">1&deg;</span>
+            <span class="min-temp">0&deg;</span>
+          </div>
+        </div>
+
+        <div class="day">
+          <p class="day-header">Day3</p>
+          <img class="day-icon" src="assets/images/icon-rain.webp" alt="">
+
+          <div class="day-info">
+            <div class="feels-like stat">
+              <p>Feels Like: <span></span></p>
+            </div>
+
+
+
+            <div class="wind stat">
+              <p>Wind: <span class="stat-number wind"></span></p>
+            </div>
+
+            <div class="perceptation stat">
+              <p>Perceptation: <span></span></p>
+            </div>
+          </div>
+          <div>
+            <span class="max-temp">1&deg;</span>
+            <span class="min-temp">0&deg;</span>
+          </div>
+        </div>
+
+        <div class="day">
+          <p class="day-header">Day4</p>
+          <img class="day-icon" src="assets/images/icon-rain.webp" alt="">
+
+          <div class="day-info">
+            <div class="feels-like stat">
+              <p>Feels Like: <span></span></p>
+            </div>
+
+
+
+            <div class="wind stat">
+              <p>Wind: <span class="stat-number wind"></span></p>
+            </div>
+
+            <div class="perceptation stat">
+              <p>Perceptation: <span></span></p>
+            </div>
+          </div>
+
+          <div>
+            <span class="max-temp">1&deg;</span>
+            <span class="min-temp">0&deg;</span>
+          </div>
+        </div>
+
+        <div class="day">
+          <p class="day-header">Day5</p>
+          <img class="day-icon" src="assets/images/icon-rain.webp" alt="">
+
+          <div class="day-info">
+            <div class="feels-like stat">
+              <p>Feels Like: <span></span></p>
+            </div>
+
+
+
+            <div class="wind stat">
+              <p>Wind: <span class="stat-number wind"></span></p>
+            </div>
+
+            <div class="perceptation stat">
+              <p>Perceptation: <span></span></p>
+            </div>
+          </div>
+
+          <div>
+            <span class="max-temp">1&deg;</span>
+            <span class="min-temp">0&deg;</span>
+          </div>
+        </div>
+
+        <div class="day">
+          <p class="day-header">Day6</p>
+          <img class="day-icon" src="assets/images/icon-rain.webp" alt="">
+
+          <div class="day-info">
+            <div class="feels-like stat">
+              <p>Feels Like: <span></span></p>
+            </div>
+
+
+
+            <div class="wind stat">
+              <p>Wind: <span class="stat-number wind"></span></p>
+            </div>
+
+            <div class="perceptation stat">
+              <p>Perceptation: <span></span></p>
+            </div>
+          </div>
+
+          <div>
+            <span class="max-temp">1&deg;</span>
+            <span class="min-temp">0&deg;</span>
+          </div>
+        </div>
+
+        <div class="day">
+          <p class="day-header">Day7</p>
+          <img class="day-icon" src="assets/images/icon-rain.webp" alt="">
+
+          <div class="day-info">
+            <div class="feels-like stat">
+              <p>Feels Like: <span></span></p>
+            </div>
+
+
+
+            <div class="wind stat">
+              <p>Wind: <span class="stat-number wind"></span></p>
+            </div>
+
+            <div class="perceptation stat">
+              <p>Perceptation: <span></span></p>
+            </div>
+          </div>
+
+          <div>
+            <span class="max-temp">1&deg;</span>
+            <span class="min-temp">0&deg;</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+
+        <div class="hour-forecast">
+        <div class="hour-forecast-header">
+          <p>Hourly forecast</p>
+          <div class="select-button">
+            <div data-currendDay="" class="select-header">
+              <p>PlaceHolder</p> <span>⌄</span>
+            </div>
+
+
+            <ul class="select-options">
+              <li data-day="Monday">Monday</li>
+              <li data-day="Tuesday">Tuesday</li>
+              <li data-day="Wednesday">Wednesday</li>
+              <li data-day="Thursday">Thursday</li>
+              <li data-day="Friday">Friday</li>
+              <li data-day="Saturday">Saturday</li>
+              <li data-day="Sunday">Sunday</li>
+            </ul>
+          </div>
+        </div>
+
+
+        <div class="hours">
+
+
+        </div>
+      </div>  
+</div>
+
+
+
+
+
+
+
+
+
+
+  <script src="weather.js"></script>
+</body>
+</html>
